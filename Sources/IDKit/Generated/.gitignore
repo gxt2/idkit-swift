@@ -2,3 +2,6 @@
 # Regenerate with: ./scripts/package-swift.sh
 *
 !.gitignore
+# module.modulemap is hand-written for the systemLibrary SPM target
+# (see Package.swift); keep it tracked so SPM can find it.
+!module.modulemap
